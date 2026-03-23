@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rodrigo V. De Astrada W. — Software Engineer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#home" class="nav-logo">RVAW</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button type="button" class="btn-theme" id="themeToggle" aria-label="Switch to dark mode">
+        <span class="theme-icon theme-icon-moon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+        <span class="theme-icon theme-icon-sun" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>Rodrigo V. De Astrada W.</h1>
+          <p class="tagline">Software Engineer</p>
+          <p class="hero-bio">Over 20 years of analysis and software development. Expert in Full-Stack Development — always learning, communicating clearly with technical and business teams, and open to new ways of working.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary" id="contactBtn">Get in touch</a>
+            <a href="RodCVEng2025.pdf" class="btn btn-secondary" download>Download CV</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="assets/profile.png" alt="Rodrigo V. De Astrada W. — Software Engineer" width="320" height="320">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <h2>About</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Background</h3>
+          <p>Bachelor of Computer Science from Catholic University, Asunción (Paraguay). Five-year curriculum in application development, networks, algorithms, software architecture, and problem-solving.</p>
+        </div>
+        <div class="about-card">
+          <h3>Tech stack</h3>
+          <p><strong>Languages:</strong> C#, JavaScript, TypeScript, SQL, T-SQL, HTML, CSS, VB.NET, VBA, R, SAP ABAP, PHP, Delphi.</p>
+          <p><strong>Frameworks & tools:</strong> Angular, .NET Core, ASP.NET, Entity Framework, AWS, Ionic, PWA, Xamarin, Blazor, Git, Jira, Power BI, Crystal Reports, SAP ERP.</p>
+        </div>
+        <div class="about-card">
+          <h3>Languages</h3>
+          <p>Spanish & Guaraní (native). English, German & Portuguese (highly proficient in spoken and written).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <h2>Featured projects</h2>
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card">
+          <div class="project-card-image">
+            <img src="https://images.unsplash.com/photo-1770478023488-e08ed7a31461?w=800&q=80&fit=crop" alt="Forestry: logging machine in a forest" width="800" height="450" loading="lazy">
+          </div>
+          <h3>Forestry business software</h3>
+          <p class="project-meta">Trimble Forestry · Desktop &amp; Web · 2021 – present</p>
+          <p>Design, documentation, development and maintenance of desktop and web solutions for the forestry business on Windows and AWS. New desktop modules in C# and Delphi, web apps in JavaScript/HTML/CSS, SAP integration (TSQL), and Crystal Reports.</p>
+          <ul class="project-tags">
+            <li>.NET Core</li>
+            <li>C#</li>
+            <li>Delphi</li>
+            <li>SQL Server</li>
+            <li>AWS</li>
+          </ul>
+        </article>
+        <article class="project-card">
+          <div class="project-card-image">
+            <img src="https://images.unsplash.com/photo-1760548425298-22aa4b60fc16?w=800&q=80&fit=crop" alt="Computer screen displaying lines of code" width="800" height="450" loading="lazy">
+          </div>
+          <h3>Full-stack web &amp; mobile solutions</h3>
+          <p class="project-meta">Protek S.R.L. · Web, Desktop &amp; Mobile · 2019 – 2020</p>
+          <p>Analysis, design and development of systems for Web, Desktop and Mobile. Functional analysis, process and database design, UX, Full Stack development, and WebServices/WebAPIs.</p>
+          <ul class="project-tags">
+            <li>Angular</li>
+            <li>PWA</li>
+            <li>Xamarin</li>
+            <li>.NET Core</li>
+            <li>NgRx</li>
+          </ul>
+        </article>
+        <article class="project-card">
+          <div class="project-card-image">
+            <img src="https://images.unsplash.com/photo-1753998943619-b9cd910887e5?w=800&q=80&fit=crop" alt="Code on a computer screen — developer workspace" width="800" height="450" loading="lazy">
+          </div>
+          <h3>Front-end &amp; process automation</h3>
+          <p class="project-meta">Indega S.A. · Web &amp; Mobile · 2017 – 2019</p>
+          <p>Senior Front End: best practices and patterns for company applications. Front-end design and development for web and mobile with Angular and Ionic, plus Excel automation with macros and VBA.</p>
+          <ul class="project-tags">
+            <li>Angular</li>
+            <li>Ionic</li>
+            <li>NgRx</li>
+            <li>TypeScript</li>
+            <li>VBA</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Contact</h2>
+      <p class="contact-intro">Based in Asunción, Paraguay. Open to collaboration and new opportunities.</p>
+      <ul class="contact-list">
+        <li><a href="mailto:rodrigo.astrada@gmail.com">rodrigo.astrada@gmail.com</a></li>
+        <li><a href="tel:+595972985085">+595 972 985085</a></li>
+        <li>Prócer A. Yegros 543, Asunción</li>
+      </ul>
+      <button type="button" class="btn btn-primary" id="copyEmailBtn">Copy email</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="currentYear"></span> Rodrigo V. De Astrada W. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
